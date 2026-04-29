@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LuckTap — Test Your Luck 🍀</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Particle canvas background -->
+  <canvas id="particles"></canvas>
+
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <h1 class="logo">Luck<span>Tap</span></h1>
+      <p class="tagline">Tap and test your luck 🍀</p>
+    </header>
+
+    <!-- Stats bar -->
+    <div class="stats-bar">
+      <div class="stat">
+        <span class="stat-label">Taps</span>
+        <span class="stat-value" id="tapCount">0</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Best Reward</span>
+        <span class="stat-value" id="bestReward">—</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Streak</span>
+        <span class="stat-value" id="streak">0 🔥</span>
+      </div>
+    </div>
+
+    <!-- Main tap area -->
+    <div class="tap-zone">
+      <button class="tap-btn" id="tapBtn" aria-label="Tap to test your luck">
+        <span class="tap-emoji" id="tapEmoji">🍀</span>
+        <span class="tap-text">TAP ME</span>
+        <div class="ripple-container" id="rippleContainer"></div>
+      </button>
+    </div>
+
+    <!-- Result card -->
+    <div class="result-card hidden" id="resultCard">
+      <div class="result-emoji" id="resultEmoji"></div>
+      <div class="result-title" id="resultTitle"></div>
+      <div class="result-message" id="resultMessage"></div>
+      <div class="result-rarity" id="resultRarity"></div>
+    </div>
+
+    <!-- History -->
+    <div class="history-section">
+      <h2>Recent Rewards</h2>
+      <div class="history-list" id="historyList">
+        <p class="empty-history">No rewards yet — start tapping!</p>
+      </div>
+    </div>
+
+    <!-- Share -->
+    <div class="share-section hidden" id="shareSection">
+      <p>Share your luck!</p>
+      <button class="share-btn" id="shareBtn" aria-label="Share your result">
+        📤 Share Result
+      </button>
+    </div>
+
+    <footer>
+      <p>Made with 🍀 — <strong>LuckTap</strong></p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
